@@ -8,7 +8,7 @@
 alias ls='ls --color=auto'
 
 # xbps aliases
-alias xinstall='sudo xbps-install -Su'
+alias xinstall='sudo xbps-install'
 alias xquery='xbps-query -Rs'
 
 export EDITOR=nvim
