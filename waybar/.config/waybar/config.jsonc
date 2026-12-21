@@ -2,14 +2,14 @@
     "layer": "top",
     "position": "top",
     "height": 30,
-    "modules-left": ["niri/workspaces", "niri/window"],
+    "modules-left": ["ext/workspaces"],
     "modules-center": ["clock"],
-    "modules-right": ["cpu", "memory", "tray"],
+    "modules-right": ["cpu", "memory", "battery"],
 
-    "niri/workspaces": {
-        "format": "{index}",
+    "ext/workspaces": {
+        "format": "{id}",
         "format-icons": {
-            "focused": "●",
+            "active": "●",
             "default": "○"
         }
     },
