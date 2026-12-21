@@ -2,9 +2,10 @@
     "layer": "top",
     "position": "top",
     "height": 30,
+    "spacing": 10,
     "modules-left": ["ext/workspaces"],
     "modules-center": ["clock"],
-    "modules-right": ["cpu", "memory", "battery"],
+    "modules-right": ["wireplumber", "cpu", "memory", "battery"],
 
     "ext/workspaces": {
         "format": "{id}",
