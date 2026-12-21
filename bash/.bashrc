@@ -6,12 +6,11 @@
 [[ $- != *i* ]] && return
 
 alias ls='ls --color=auto'
-alias ll='ls --color=auto -al'
-alias v='nvim'
+
+# xbps aliases
+alias xinstall='sudo xbps-install'
+alias xquery='xbps-query'
 
 export EDITOR=nvim
-
-# opencode
-export PATH=/home/sampaio/.opencode/bin:$PATH
 
 eval "$(starship init bash)"
