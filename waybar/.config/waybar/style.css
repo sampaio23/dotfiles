@@ -64,9 +64,12 @@ window#waybar {
   color: red;
 }
 
-#battery.charging,
-#battery.plugged {
+#battery.charging {
   background-color: #26a65b;
+}
+
+#battery.plugged {
+  background-color: #5e56cf;
 }
 
 #battery.warning:not(.charging) {
