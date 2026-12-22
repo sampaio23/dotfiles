@@ -1,43 +1,21 @@
+/* ====== Bar ====== */
+
 * {
+  font-family: UbuntuMono Nerd Font, Symbols Nerd Font, "Font Awesome 6 Free", "Font Awesome 6 Brands";
   font-size: 16px;
   min-height: 0;
-  border-radius: 0.5rem;
-  padding: 0.1rem;
+  border-radius: 0rem;
+  padding: 0rem;
 }
 
 window#waybar {
-  background: rgba(25, 25, 25, 0.9);
+  background: rgba(0, 0, 0, 0.9);
   color: rgb(255, 255, 255);
 }
 
-tooltip {
-  background: #000000;
-}
-tooltip label {
-  color: white;
-}
-
-#workspaces button {
-  padding: 0 5px;
-  background: transparent;
-  color: white;
-  border-bottom: 3px solid transparent;
-}
-
-#workspaces button.focused {
-  background: #64727d;
-  border-bottom: 3px solid white;
-}
-
-#mode,
 #clock,
 #battery {
   padding: 0 10px;
-}
-
-#mode {
-  background: #64727d;
-  border-bottom: 3px solid white;
 }
 
 #clock,
@@ -52,15 +30,68 @@ tooltip label {
 #wireplumber,
 #custom-media,
 #tray,
-#mode,
 #idle_inhibitor,
 #scratchpad,
 #mpd {
-  margin: 2px;
+  margin: 4px;
   padding-left: 4px;
   padding-right: 4px;
   color: #ffffff;
 }
+
+/* ====== Workspaces ====== */
+
+#workspaces button {
+  padding: 0 5px;
+  background: transparent;
+  color: white;
+  border-bottom: 3px solid transparent;
+}
+
+#workspaces button.active {
+  background: #64727d;
+  border-bottom: 3px solid white;
+}
+
+/* ====== Battery ====== */
+
+#battery {
+  color: #ffffff;
+  border-radius: 0.5rem;
+}
+
+#battery icon {
+  color: red;
+}
+
+#battery.charging,
+#battery.plugged {
+  background-color: #26a65b;
+}
+
+#battery.warning:not(.charging) {
+  background-color: #853c3c;
+}
+
+#battery.critical:not(.charging) {
+  background-color: #f53c3c;
+}
+
+/* ====== Network ====== */
+
+#network {
+  color: #ffffff;
+  border-radius: 0.5rem;
+  padding-left: 8px;
+  padding-right: 8px;
+
+}
+
+#network.disconnected {
+  background-color: #f53c3c;
+}
+
+/* ========================== */
 
 .modules-left > widget:first-child > #workspaces {
   margin-left: 0;
@@ -70,53 +101,8 @@ tooltip label {
   margin-right: 0;
 }
 
-#clock {
-  font-size: 14px;
-}
-
-#battery icon {
-  color: red;
-}
-
-#battery.charging,
-#battery.plugged {
-  color: #ffffff;
-  background-color: #26a65b;
-}
-
-@keyframes blink {
-  to {
-    background-color: #ffffff;
-    color: #000000;
-  }
-}
-
-#battery.warning:not(.charging) {
-  background-color: #f53c3c;
-  color: #ffffff;
-  animation-name: blink;
-  animation-duration: 0.5s;
-  animation-timing-function: linear;
-  animation-iteration-count: infinite;
-  animation-direction: alternate;
-}
-
-#battery.critical:not(.charging) {
-  background-color: #f53c3c;
-  color: #ffffff;
-  animation-name: blink;
-  animation-duration: 0.5s;
-  animation-timing-function: linear;
-  animation-iteration-count: infinite;
-  animation-direction: alternate;
-}
-
 label:focus {
   background-color: #000000;
-}
-
-#network.disconnected {
-  background-color: #f53c3c;
 }
 
 #temperature.critical {
@@ -132,3 +118,9 @@ label:focus {
   background-color: #eb4d4b;
 }
 
+tooltip {
+  background: #000000;
+}
+tooltip label {
+  color: white;
+}
