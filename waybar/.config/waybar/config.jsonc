@@ -8,7 +8,8 @@
       "ext/workspaces"
     ],
     "modules-center": [
-      "clock"
+      "clock",
+      "idle_inhibitor"
     ],
     "modules-right": [
       "temperature",
@@ -18,11 +19,6 @@
       "pulseaudio",
       "battery"
     ],
-
-    "clock": {
-        "format": "{:%A %B %d %H:%M}",
-        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
-    },
 
     "battery": {
         "states": {
@@ -42,8 +38,21 @@
         ]
     },
 
+    "clock": {
+        "format": "{:%A %B %d %H:%M}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+
     "ext/workspaces": {
         "format": "{id}"
+    },
+
+    "idle_inhibitor": {
+      "format": "{icon} ",
+      "format-icons": {
+        "activated": "",
+        "deactivated": ""
+      }
     },
 
     "network": {
