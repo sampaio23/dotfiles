@@ -73,11 +73,11 @@ window#waybar {
 }
 
 #battery.warning:not(.charging) {
-  background-color: #853c3c;
+  background-color: #c52c2c;
 }
 
 #battery.critical:not(.charging) {
-  background-color: #f53c3c;
+  background-color: #f52c2c;
 }
 
 /* ====== Idle Inhibitor ====== */
@@ -89,6 +89,23 @@ window#waybar {
 #idle_inhibitor.activated {
   background-color: #fcf0f1;
   color: #2d2d2d;
+}
+
+/* ====== MPD ====== */
+
+#mpd {
+  border-radius: 0.5rem;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+#mpd.playing,
+#mpd.paused {
+  background-color: #26a65b;
+}
+
+#mpd.disconnected {
+  background-color: #f53c3c;
 }
 
 /* ====== Network ====== */

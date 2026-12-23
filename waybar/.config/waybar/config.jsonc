@@ -12,21 +12,23 @@
       "idle_inhibitor"
     ],
     "modules-right": [
+      "mpd",
       "temperature",
       "cpu",
       "memory",
       "network",
-      "pulseaudio",
-      "battery"
+      "wireplumber",
+      "battery",
+      "tray"
     ],
 
     "battery": {
         "states": {
-            "warning": 30,
-            "critical": 15
+            "warning": 20,
+            "critical": 10
         },
         "format": "{icon} {capacity}%",
-        "format-charging": " {capacity}%",
+        "format-charging": "󰂄 {capacity}%",
         "format-plugged": " {capacity}%",
         "format-alt": "{icon} {time}",
         "format-icons": [
@@ -53,6 +55,17 @@
         "activated": "",
         "deactivated": ""
       }
+    },
+
+    "mpd": {
+        "format": "{stateIcon}  {artist} - {title}",
+        "format-disconnected": "  disconnected",
+        "format-stopped": "  ",
+        "interval": 5,
+        "state-icons": {
+            "paused": "",
+            "playing": ""
+        }
     },
 
     "network": {
@@ -82,7 +95,7 @@
         ""
       ]
     },
-    "pulseaudio": {
+    "wireplumber": {
       "scroll-step": 5,
       "format": "{icon}  {volume}% {format_source}",
       "format-bluetooth": " {icon} {volume}% {format_source}",
